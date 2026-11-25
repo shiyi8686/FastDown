@@ -1,4 +1,4 @@
-# 快下 FastDown · Windows 全能下载器
+# IDM平替下载器·全网视频下载器·快下FastDown · Windows 全能下载器
 
 **简体中文** | [English](README.en.md)
 
