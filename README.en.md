@@ -1,6 +1,6 @@
-# FastDown · All-in-one Download Manager for Windows
+# IDM Beater · All-in-one Video Downloader · FastDown · Windows Download Manager
 
-> **A free alternative to IDM**: direct links with multi-threaded acceleration, magnet / BitTorrent,
+> **Beats IDM**: direct links with multi-threaded acceleration, magnet / BitTorrent,
 > video & audio extraction, and subtitles — all in one client.
 > Bundles **yt-dlp / ffmpeg / aria2c**, so there is nothing to install or configure.
 
@@ -50,7 +50,7 @@ Grab the latest build from [**Releases**](../../releases/latest):
 
 | File | Description |
 |---|---|
-| `FastDown_v6.1_Setup_win64.zip` | Installer (setup wizard + client + browser extension + manual) |
+| `FastDown_v6.2_Setup_win64.zip` | Installer (setup wizard + client + browser extension + manual) |
 | `FastDown_v6.1_Tutorial_zh.mp4` | 6-minute video tutorial (Chinese narration, subtitles included) |
 
 Unzip and run `FastDown_Setup.exe`. **Keep the `FastDown` folder next to `FastDown_Setup.exe`** — the installer copies files from it.
@@ -110,6 +110,13 @@ No. Ordinary file links are downloaded as-is instead of being sent to the video 
 
 ## 🆕 Changelog
 
+### v6.2 (2026-11-29)
+- Faster: YouTube now prefers the default client, 6-7s parsing (was 10s), quality up to 2160p
+- Faster: 10-minute parse cache, instant reopen of the same video
+- Improved: kernel manager is now a table with per-kernel one-click upgrade
+- Improved: node check only triggers on connection failures, not login/cookie issues
+- Fixed: floating bar not showing / not clickable on X and similar pages
+
 ### v6.1 (2026-10-28)
 - Fix: Chrome extension error `background.scripts requires manifest version of 2 or lower` (per-browser manifests)
 - Fix: content script blocked by page CSP when calling `127.0.0.1` on Chrome (requests now proxied through the service worker)
@@ -122,7 +129,7 @@ No. Ordinary file links are downloaded as-is instead of being sent to the video 
 Every release asset ships with a `sha256` file:
 
 ```powershell
-Get-FileHash .\FastDown_v6.1_Setup_win64.zip -Algorithm SHA256
+Get-FileHash .\FastDown_v6.2_Setup_win64.zip -Algorithm SHA256
 ```
 
 ## ⚠️ Disclaimer
