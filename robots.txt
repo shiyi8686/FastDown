@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shiyi8686.github.io/FastDown/sitemap.xml
