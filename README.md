@@ -49,7 +49,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| `FastDown_v6.1_Setup_win64.zip` | 安装版（安装向导 + 主程序 + 浏览器扩展 + 使用手册） |
+| `FastDown_v6.2_Setup_win64.zip` | 安装版（安装向导 + 主程序 + 浏览器扩展 + 使用手册） |
 | `FastDown_v6.1_Tutorial_zh.mp4` | 6 分钟视频教程（中文语音 + 中文字幕） |
 
 解压后双击 `FastDown_Setup.exe`。**`FastDown` 文件夹必须和 `FastDown_Setup.exe` 放在一起**，安装程序要从里面复制文件。
@@ -111,6 +111,14 @@
 
 ## 🆕 更新日志
 
+### v6.2（2026-11-29）
+- 提速：YouTube 改用 default client 优先，解析 6~7 秒（原 10 秒），画质由 1080p 提升到 2160p
+- 提速：解析缓存 10 分钟，同一视频二次打开秒显
+- 改进：内核管理改为表格，每个内核单独点升级，自动下载覆盖；同版本不再误报
+- 改进：节点检测只在线路故障时提示，cookies/登录问题不再误导去换节点
+- 修复：X 站等页面悬浮条不弹出、点击没反应（淡出状态机初值问题）
+- 改进：手册配图全部换成真实界面截图，五款皮肤逐张展示
+
 ### v6.1（2026-10-28）
 - 修复：Chrome 下扩展报 `background.scripts requires manifest version of 2 or lower`（manifest 按浏览器分叉）
 - 修复：Chrome 下内容脚本直连 `127.0.0.1` 被页面 CSP 拦截，导致悬浮条「连不上客户端」（改由后台代发）
@@ -123,7 +131,7 @@
 每个 Release 附件都附 `sha256`，核对（PowerShell）：
 
 ```powershell
-Get-FileHash .\FastDown_v6.1_Setup_win64.zip -Algorithm SHA256
+Get-FileHash .\FastDown_v6.2_Setup_win64.zip -Algorithm SHA256
 ```
 
 ## ⭐ 关注更新
