@@ -49,12 +49,13 @@
 
 | 文件 | 说明 |
 |---|---|
-| `FastDown_v6.2_Setup_win64.zip` | 安装版（安装向导 + 主程序 + 浏览器扩展 + 使用手册） |
+| `FastDown_v6.2.1_Green_win64.zip` | **绿色版（推荐）**：解压即用，内核已打包进主程序，拷到任意电脑都能跑 |
+| `FastDown_v6.2_Setup_win64.zip` | 安装版（旧版，安装向导 + 主程序 + 浏览器扩展 + 使用手册） |
 | `FastDown_v6.1_Tutorial_zh.mp4` | 6 分钟视频教程（中文语音 + 中文字幕） |
 
-解压后双击 `FastDown_Setup.exe`。**`FastDown` 文件夹必须和 `FastDown_Setup.exe` 放在一起**，安装程序要从里面复制文件。
+**绿色版用法**：解压后双击 `FastDown.exe` 即可，不用安装、不写注册表。整个文件夹可以拷到 U 盘或任意电脑。`merchant.json` 和 `.sig` 必须和 exe 保持同级。
 
-**系统要求**：Windows 10 / 11（64 位）。无需管理员权限即可运行；装到 `Program Files` 时才需要管理员。
+**系统要求**：Windows 10 / 11（64 位）。境外站（YouTube / TikTok / X 等）需自备代理，国内站直连即可。
 
 ## 🎬 视频教程（6 分钟，在线看）
 
@@ -111,6 +112,15 @@
 
 ## 🆕 更新日志
 
+### v6.2.1 绿色版（2026-12-03）
+- 新增：绿色版，内核打包进 exe，解压即用、不写注册表，可整文件夹拷走
+- 修复：YouTube 解析 429（多客户端方案 + 限流退避），实测 12 秒出全档位
+- 修复：优酷正片 m3u8 识别（路径式 `/playlist/m3u8`），不再下成广告
+- 修复：央视 h5e 解密被系统 Deno 抢占导致只下低清，现专用 node.exe
+- 修复：新片场"最高画质"用实时直链，解决签名过期 403
+- 修复：Chrome 禁用 CRX 拖入问题，随包提供「加载已解压的扩展」目录
+- 改进：YouTube 10MB Range 分块下载；字幕改为独立 SRT 文件
+
 ### v6.2（2026-11-29）
 - 提速：YouTube 改用 default client 优先，解析 6~7 秒（原 10 秒），画质由 1080p 提升到 2160p
 - 提速：解析缓存 10 分钟，同一视频二次打开秒显
@@ -131,7 +141,7 @@
 每个 Release 附件都附 `sha256`，核对（PowerShell）：
 
 ```powershell
-Get-FileHash .\FastDown_v6.2_Setup_win64.zip -Algorithm SHA256
+Get-FileHash .\FastDown_v6.2.1_Green_win64.zip -Algorithm SHA256
 ```
 
 ## ⭐ 关注更新
